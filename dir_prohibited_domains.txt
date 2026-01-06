@@ -1491,7 +1491,7 @@ www.ushareit.com
 www.ushareit.ru
 www.wshareit.com
 zj-api.wshareit.com
-_tcp.wecom.work
+wecom.work
 acc.idqqimg.com
 account.tencent.com
 accounts.tencent.com
